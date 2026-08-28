@@ -1,10 +1,4 @@
-Haklısın! Kurulum dosyası (Setup) sıkıştırılmış olarak ~215 MB iken, kurulu uygulama (Electron çekirdeği, FFmpeg ve yt-dlp ile birlikte) diskte **~900 MB** yer kaplıyor. Ayrıca video işleme ve geçici dosyalar için de biraz boş alan önerilmesi çok daha doğru.
 
-Düzeltilmiş tam metin:
-
----
-
-```markdown
 # 💎 Welcome to the Ruby Downloader Wiki
 
 Welcome to the official documentation and user guide for **Ruby Downloader** — a powerful, modern, and lightweight media downloader for Windows built with Electron, Express, and yt-dlp.
